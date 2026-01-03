@@ -41,6 +41,22 @@ public class HiddenDropdown
 		
 		System.out.println("this is the total number of options:" + alloptions.size());
 
+	
+		
+		for(WebElement options:alloptions)
+		  {
+			System.out.println(options.getText());
+		  }
+
+		  
+
+
+
+          
+	
+
+		
+
 		driver.quit();
 	
 		
