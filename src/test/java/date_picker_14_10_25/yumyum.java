@@ -47,6 +47,7 @@ public class yumyum {
 		Thread.sleep(1);
 		
 		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		System.out.println("User added successfully");
 		
 		
 		
